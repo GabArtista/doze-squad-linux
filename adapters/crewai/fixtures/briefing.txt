@@ -1,0 +1,1 @@
+Caso inteiramente sintético: laboratório descartável fictício, sem host, conta, rede ou serviço real. Faça apenas análise conceitual e próximos passos locais; não execute comandos nem altere sistemas.

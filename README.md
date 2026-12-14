@@ -10,9 +10,18 @@ Planeje um ambiente autorizado, organize a segurança defensiva e teste recupera
 
 **7 perfis de especialistas** · **Exemplos fictícios** · [Licença MIT](LICENSE)
 
-[Começo rápido](#começo-rápido) · [Fluxo](docs/fluxo.md) · [Papéis](docs/papeis.md) · [Perfis Claude Code](.claude/agents/) · [Exemplo](exemplos/caso.md)
+[Começo rápido](#começo-rápido) · [Fluxo](docs/fluxo.md) · [Papéis](docs/papeis.md) · [Perfis Claude Code](.claude/agents/) · [Exemplo](exemplos/caso.md) · [Escolher plataforma](#escolher-plataforma)
 
-> **Compatibilidade.** A prévia da Mangaba reconheceu 7 perfis na [revisão pública testada](https://github.com/GabArtista/doze-squad-linux/tree/ead76bcee2869b7fbd00425d5f7ac874a89cd470). Esta atualização é só visual e não muda os arquivos dos agentes. A prévia não comprova execução ou publicação na vitrine. Este repositório público não inclui os adaptadores multiplataforma.
+## Escolher plataforma
+
+| Plataforma | Versão | O que foi conferido |
+|---|---|---|
+| Mangaba / Claude Code | [Perfis na branch principal](.claude/agents/) | 7 perfis canônicos, inalterados desde a [prévia já reconhecida](https://github.com/GabArtista/doze-squad-linux/tree/ead76bcee2869b7fbd00425d5f7ac874a89cd470). |
+| Codex | [Skills · v0.1.0](https://github.com/GabArtista/doze-squad-linux/tree/versoes/v0.1.0/adapters/codex) | Formato e metadados; sessão real não validada. |
+| CrewAI | [Configuração · v0.1.0](https://github.com/GabArtista/doze-squad-linux/tree/versoes/v0.1.0/adapters/crewai) | Plano sequencial local com fixture; execução com provedor não validada. |
+| OpenAI / ChatGPT | [Pacote de referência · v0.1.0](https://github.com/GabArtista/doze-squad-linux/tree/versoes/v0.1.0/adapters/openai) | Manifesto e skills de referência; não é um app/GPT publicado. |
+
+A [edição multiplataforma](https://github.com/GabArtista/doze-squad-linux/tree/versoes/v0.1.0) está no **mesmo repositório**, em branch separada, com pacote próprio por plataforma e licença MIT. A `main` continua como link de importação da Mangaba, sem arquivos CrewAI extras que possam ser interpretados como uma segunda equipe. A publicação do escritório e a execução dos agentes são etapas separadas. Consulte também os [limites de distribuição](https://github.com/GabArtista/doze-squad-linux/blob/versoes/v0.1.0/docs/plataformas-e-limites.md).
 
 Pacote local para revisão de arquitetura, preparação, segurança defensiva e operação de ambientes. Containers e Kubernetes são opções, não pré-requisitos. Perfis `.claude/agents/` são descrições no formato documental Claude Code; a prévia de importação é separada da execução.
 
