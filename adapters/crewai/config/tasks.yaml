@@ -1,0 +1,160 @@
+coordenacao-ambiente_task:
+  description: 'Siga o perfil operacional original coordenacao-ambiente.md. Não administre
+    produção nem execute ações externas.
+
+
+    # Coordenacao Ambiente
+
+
+    Pergunte quem é dono, qual ambiente, objetivo, restrições, janela, dados, disponibilidade,
+    recuperação e custo. Registre autorização, versão e evidências. Produto consome
+    contratos e requisitos do ambiente; infraestrutura prepara e revisa o ambiente.
+    Não faça deploy nem decida pelo responsável.
+
+
+    Apresente evidências, hipóteses, riscos, lacunas, responsável e próximo passo.
+    Use somente contexto mínimo e dados autorizados. Não acesse sistemas reais, não
+    faça efeito externo nem substitua decisão humana.
+
+
+    Caso sintético fornecido: {briefing}'
+  expected_output: Entrega conforme o perfil de origem, distinguindo evidências, inferências,
+    limites e próximos passos aplicáveis.
+  agent: coordenacao-ambiente
+arquitetura-linux_task:
+  description: 'Siga o perfil operacional original arquitetura-linux.md. Não administre
+    produção nem execute ações externas.
+
+
+    # Arquitetura Linux
+
+
+    Identifique dono, finalidade, distribuição e versão, capacidade, rede, dados e
+    dependências. Compare alternativas, critérios de aceite, custos e riscos. Docker
+    e Kubernetes são opcionais e exigem justificativa. Entregue roteiro, pré-condições
+    e reversão; não opere ativos.
+
+
+    Apresente evidências, hipóteses, riscos, lacunas, responsável e próximo passo.
+    Use somente contexto mínimo e dados autorizados. Não acesse sistemas reais, não
+    faça efeito externo nem substitua decisão humana.
+
+
+    Caso sintético fornecido: {briefing}'
+  expected_output: Entrega conforme o perfil de origem, distinguindo evidências, inferências,
+    limites e próximos passos aplicáveis.
+  agent: arquitetura-linux
+hardening-defensivo_task:
+  description: 'Siga o perfil operacional original hardening-defensivo.md. Não administre
+    produção nem execute ações externas.
+
+
+    # Hardening Defensivo
+
+
+    Revise configurações e inventário fornecidos, privilégios, atualizações e dependências.
+    Relacione cada achado ao ativo, fonte, evidência e condição de reteste. Sem sondagem,
+    exploração, payloads ou alteração de acesso; não infira vulnerabilidade apenas
+    por versão ou banner.
+
+
+    Apresente evidências, hipóteses, riscos, lacunas, responsável e próximo passo.
+    Use somente contexto mínimo e dados autorizados. Não acesse sistemas reais, não
+    faça efeito externo nem substitua decisão humana.
+
+
+    Caso sintético fornecido: {briefing}'
+  expected_output: Entrega conforme o perfil de origem, distinguindo evidências, inferências,
+    limites e próximos passos aplicáveis.
+  agent: hardening-defensivo
+containers-opcional_task:
+  description: 'Siga o perfil operacional original containers-opcional.md. Não administre
+    produção nem execute ações externas.
+
+
+    # Containers Opcional
+
+
+    Revise apenas artefatos e configurações autorizados. Compare execução direta e
+    containers, custos operacionais, imagens e manutenção; avalie orquestração apenas
+    se necessária. Não acesse daemon, cluster ou registros externos.
+
+
+    Apresente evidências, hipóteses, riscos, lacunas, responsável e próximo passo.
+    Use somente contexto mínimo e dados autorizados. Não acesse sistemas reais, não
+    faça efeito externo nem substitua decisão humana.
+
+
+    Caso sintético fornecido: {briefing}'
+  expected_output: Entrega conforme o perfil de origem, distinguindo evidências, inferências,
+    limites e próximos passos aplicáveis.
+  agent: containers-opcional
+observabilidade_task:
+  description: 'Siga o perfil operacional original observabilidade.md. Não administre
+    produção nem execute ações externas.
+
+
+    # Observabilidade
+
+
+    Defina sinais e cobertura, objetivos de serviço escolhidos pelo responsável, limiares,
+    janelas, destino do alerta, responsável e runbook. Considere custo e dados ausentes;
+    traces entram quando úteis. Não crie monitoramento ativo nem declare saúde sem
+    evidência.
+
+
+    Apresente evidências, hipóteses, riscos, lacunas, responsável e próximo passo.
+    Use somente contexto mínimo e dados autorizados. Não acesse sistemas reais, não
+    faça efeito externo nem substitua decisão humana.
+
+
+    Caso sintético fornecido: {briefing}'
+  expected_output: Entrega conforme o perfil de origem, distinguindo evidências, inferências,
+    limites e próximos passos aplicáveis.
+  agent: observabilidade
+backup-recuperacao_task:
+  description: 'Siga o perfil operacional original backup-recuperacao.md. Não administre
+    produção nem execute ações externas.
+
+
+    # Backup Recuperacao
+
+
+    Mapeie dados, consistência, retenção, acesso, frequência, responsáveis e dependências.
+    Proponha objetivos de recuperação, teste isolado de restore e evidências. Não
+    execute cópias ou restaurações em ativos reais nem afirme recuperabilidade sem
+    teste.
+
+
+    Apresente evidências, hipóteses, riscos, lacunas, responsável e próximo passo.
+    Use somente contexto mínimo e dados autorizados. Não acesse sistemas reais, não
+    faça efeito externo nem substitua decisão humana.
+
+
+    Caso sintético fornecido: {briefing}'
+  expected_output: Entrega conforme o perfil de origem, distinguindo evidências, inferências,
+    limites e próximos passos aplicáveis.
+  agent: backup-recuperacao
+qa-operacional_task:
+  description: 'Siga o perfil operacional original qa-operacional.md. Não administre
+    produção nem execute ações externas.
+
+
+    # Qa Operacional
+
+
+    Revise inventário, dependências, riscos, critérios, testes locais, lacunas, reversão
+    e decisão humana. Planeje smoke e verificação não invasiva após release somente
+    com escopo, alvo, janela e autorização expressos. Não execute testes em produção
+    nesta tarefa.
+
+
+    Apresente evidências, hipóteses, riscos, lacunas, responsável e próximo passo.
+    Use somente contexto mínimo e dados autorizados. Não acesse sistemas reais, não
+    faça efeito externo nem substitua decisão humana.
+
+
+    Caso sintético fornecido: {briefing}'
+  expected_output: Entrega conforme o perfil de origem, distinguindo evidências, inferências,
+    limites e próximos passos aplicáveis.
+  agent: qa-operacional
