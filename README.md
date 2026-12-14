@@ -66,7 +66,7 @@ Os perfis Claude declaram uma lista mínima de ferramentas no frontmatter. A ses
 
 ## Outros squads da Doze Tech
 
-- [Desenvolvimento de Produto](https://github.com/GabArtista/doze-squad-produto)
+- [Desenvolvimento de Produto](https://github.com/GabArtista/dozetech-squad-desenvolvimento-de-produto)
 - [Observatório e Tomada de Decisão](https://github.com/GabArtista/doze-squad-observatorio)
 
 ## Suporte e contato comercial
