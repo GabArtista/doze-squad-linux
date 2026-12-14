@@ -1,12 +1,26 @@
-# Preparação de Ambiente Linux
+# Doze Tech · Servidor e Ambiente Linux
 
-Pacote local para revisão de arquitetura, preparação, segurança defensiva e operação de ambientes. Containers e Kubernetes são opções, não pré-requisitos. Perfis `.claude/agents/` são descrições no formato documental Claude Code; importação e execução na Mangaba não foram testadas.
+<p align="center">
+  <img src="docs/doze-capa.svg" alt="Céu azul e nuvens da Doze Tech, com uma mão sustentando uma esfera de vidro." width="100%">
+</p>
+
+## Do inventário à recuperação.
+
+Planeje um ambiente autorizado, organize a segurança defensiva e teste recuperação localmente antes de levar qualquer mudança a um servidor real.
+
+**7 perfis de especialistas** · **Exemplos fictícios** · [Licença MIT](LICENSE)
+
+[Começo rápido](#começo-rápido) · [Fluxo](docs/fluxo.md) · [Papéis](docs/papeis.md) · [Perfis Claude Code](.claude/agents/) · [Exemplo](exemplos/caso.md)
+
+> **Compatibilidade.** A prévia da Mangaba reconheceu 7 perfis na [revisão pública testada](https://github.com/GabArtista/doze-squad-linux/tree/ead76bcee2869b7fbd00425d5f7ac874a89cd470). Esta atualização é só visual e não muda os arquivos dos agentes. A prévia não comprova execução ou publicação na vitrine. Este repositório público não inclui os adaptadores multiplataforma.
+
+Pacote local para revisão de arquitetura, preparação, segurança defensiva e operação de ambientes. Containers e Kubernetes são opções, não pré-requisitos. Perfis `.claude/agents/` são descrições no formato documental Claude Code; a prévia de importação é separada da execução.
 
 Comece por [fluxo](docs/fluxo.md), [papéis](docs/papeis.md), [fontes](docs/fontes.md) e [exemplo fictício](exemplos/caso.md). Produto recebe o contrato do ambiente e os requisitos operacionais; este pacote assume o desenho e a preparação do ambiente.
 
 Nenhuma configuração altera sistemas por si só. A pessoa responsável autoriza alvos, janela, ferramentas, permissões e custos, aprova mudanças e decide release. Não se acessa produção nesta entrega. Não sondar alvos, explorar vulnerabilidades ou automatizar contenção.
 
-Antes de compartilhar, revisar autoria, licença, histórico e dados; os novos artefatos estão sob licença MIT em LICENSE. Depois de autorização específica do repositório público e destino, conferir na prévia nomes, descrições, caminhos, contagem e commit. Registrar resultado e pedir aprovação específica antes de vincular e publicar. Não há remoto configurado.
+Antes de compartilhar, revisar autoria, licença, histórico e dados; os novos artefatos estão sob licença MIT em LICENSE. Depois de autorização específica do repositório público e destino, conferir na prévia nomes, descrições, caminhos, contagem e commit. Registrar resultado e pedir aprovação específica antes de vincular e publicar. O repositório é público no GitHub; esta documentação não implica uma publicação na Mangaba.
 
 ## Começo rápido
 
@@ -33,3 +47,8 @@ A receita para executar o cenário em container rootless sem rede no runtime est
 Quando não houver engine de container, `scripts/bwrap_lab.py` oferece um exercício em namespaces Linux com user, rede e PID separados. Ele verifica o isolamento antes de pedir autorização; exige uma confirmação para entrar no laboratório e outra para aplicar estado sintético. O exercício só usa loopback e arquivos temporários dentro do tmpfs. Veja [o guia do bwrap](docs/bwrap-lab.md) para pré-requisitos, evidências, limites e diagnóstico. Não é VM nem teste de produção.
 
 Os perfis Claude declaram uma lista mínima de ferramentas no frontmatter. A sessão e o operador precisam configurar permissões efetivas; listas textuais não substituem controles de segurança. Pesquisa online, testes por shell e outras capacidades exigem configuração e autorização explícitas; não foram testadas no Claude Code nesta revisão.
+
+## Outros squads da Doze Tech
+
+- [Desenvolvimento de Produto](https://github.com/GabArtista/doze-squad-produto)
+- [Observatório e Tomada de Decisão](https://github.com/GabArtista/doze-squad-observatorio)
