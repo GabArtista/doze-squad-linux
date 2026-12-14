@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 150" width="480" height="150"><defs><linearGradient id="g"><stop stop-color="#134f75"/><stop offset="1" stop-color="#2476a0"/></linearGradient></defs>
+<style>text{font-family:system-ui,Arial,sans-serif;fill:#fff}.k{font-size:18px;font-weight:750;letter-spacing:1px}.t{font-size:31px;font-weight:750}.sub{font-size:21px;fill:#e9f4ff}.tag{font-size:17px;font-weight:700;fill:#fff}</style>
+<rect x="0" y="0" width="480" height="150" rx="22" fill="url(#g)"/>
+<circle cx="442" cy="18" r="90" fill="#fff" opacity=".1"/><circle cx="455" cy="119" r="77" fill="#fff" opacity=".1"/>
+<path d="M340 116c8-19 25-24 41-19 8-16 34-21 49-8 19-5 38 2 50 14v47H322c1-13 7-27 18-34z" fill="#fff" opacity=".13"/>
+<text x="24" y="38" class="k">DOZE TECH · 03</text><text x="24" y="82" class="t">CrewAI</text><text x="24" y="118" class="sub">Plano e configuração</text><text x="449" y="77" text-anchor="end" class="tag">v0.1.0</text></svg>
